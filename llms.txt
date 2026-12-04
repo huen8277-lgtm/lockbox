@@ -22,6 +22,9 @@
 - [신분증·서류 사진 보관 총정리: 서류별로 다른 위험과 대신 둘 곳](https://lockboxapp.co.kr/id-document-photo-guide.html): 신분증, 운전면허증, 여권, 통장 사본, 보안카드 사진을 휴대폰에 둘 때 무엇이 위험하고 어디에 둘지 서류별로 정리했습니다. 보낼 때 가릴 칸, 워터마크, 유출됐을 때 할 일까지 한곳에서 봅니다.
 - [비밀번호·시드 문구·금고 앱 총정리: 메모 앱 대신 어디에 둘까](https://lockboxapp.co.kr/password-seed-vault-guide.html): 비밀번호 메모, 코인 시드 문구(니모닉), 사진 금고 앱 비밀번호를 어디에 어떻게 둘지 정리했습니다. 암호 앱과 금고 앱의 역할 차이, 잊어버렸을 때와 유출됐을 때 할 일까지 한곳에서 봅니다.
 
+## English guides
+- [Is the iPhone Hidden Album Safe? 4 Ways Someone Can Still See It](https://lockboxapp.co.kr/en-iphone-hidden-album-safe.html): The Hidden album opens with your iPhone passcode. See who can still view hidden photos, how to lock the album down, and when you need a separate lock.
+
 ## 안내 글 (사진·서류를 지키는 방법)
 - [보안카드 사진 보관, 한 장에 이체 번호가 통째로 찍히는 문제와 3단계](https://lockboxapp.co.kr/security-card-photo-storage.html): 보안카드 사진 보관 방법을 정리했습니다. 사진이 새는 경로와 지우는 순서, OTP로 바꾸는 방법, 꼭 남겨야 할 때 잠가 두는 법과 흔한 실수 점검표까지.
 - [신분증 사진 유출됐을 때 할 일, 재발급보다 먼저 막을 5가지](https://lockboxapp.co.kr/id-card-photo-leaked.html): 신분증 사진 유출됐을 때 할 일을 정리했습니다. 넘어간 정보별 위험, 계좌개설·대출·오픈뱅킹 안심차단과 휴대폰 가입 제한 순서, 재발급이 소용없는 경우와 흔한 실수까지.
