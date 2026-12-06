@@ -23,6 +23,7 @@
 - [비밀번호·시드 문구·금고 앱 총정리: 메모 앱 대신 어디에 둘까](https://lockboxapp.co.kr/password-seed-vault-guide.html): 비밀번호 메모, 코인 시드 문구(니모닉), 사진 금고 앱 비밀번호를 어디에 어떻게 둘지 정리했습니다. 암호 앱과 금고 앱의 역할 차이, 잊어버렸을 때와 유출됐을 때 할 일까지 한곳에서 봅니다.
 
 ## English guides
+- [How to Lock Photos on iPhone With a Different Password: 4 Ways](https://lockboxapp.co.kr/en-lock-photos-iphone-different-password.html): Face ID and the Hidden album still open with your iPhone passcode. See 4 ways to lock photos behind a separate password, what each one misses, and a checklist.
 - [Is the iPhone Hidden Album Safe? 4 Ways Someone Can Still See It](https://lockboxapp.co.kr/en-iphone-hidden-album-safe.html): The Hidden album opens with your iPhone passcode. See who can still view hidden photos, how to lock the album down, and when you need a separate lock.
 
 ## 안내 글 (사진·서류를 지키는 방법)
