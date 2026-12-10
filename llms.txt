@@ -23,6 +23,7 @@
 - [비밀번호·시드 문구·금고 앱 총정리: 메모 앱 대신 어디에 둘까](https://lockboxapp.co.kr/password-seed-vault-guide.html): 비밀번호 메모, 코인 시드 문구(니모닉), 사진 금고 앱 비밀번호를 어디에 어떻게 둘지 정리했습니다. 암호 앱과 금고 앱의 역할 차이, 잊어버렸을 때와 유출됐을 때 할 일까지 한곳에서 봅니다.
 
 ## English guides
+- [Do Hidden Photos Back Up to iCloud? Yes, but Not Everywhere](https://lockboxapp.co.kr/en-do-hidden-photos-back-up-to-icloud.html): Hiding a photo doesn't keep it out of the cloud. See when hidden photos sync to iCloud, why Google Photos skips them, and who can still open them on iCloud.com.
 - [Photo Vault App Forgot Password? 4 Ways Back In, 1 Big Trap](https://lockboxapp.co.kr/en-photo-vault-app-forgot-password.html): Locked out of your photo vault app? Don't delete it yet. See the 4 recovery routes vault apps use, what deleting does to your photos, and a lockout checklist.
 - [Where to Store Your Seed Phrase: Safe Spots and 5 to Avoid](https://lockboxapp.co.kr/en-where-to-store-seed-phrase.html): A screenshot or a note on your phone is one leak away from an empty wallet. See where to keep a seed phrase at home, paper vs metal, and 5 places to avoid.
 - [Is It Safe to Send a Photo of Your ID? What to Cover First](https://lockboxapp.co.kr/en-send-photo-of-id-safe.html): Someone wants a picture of your driver's license or passport. See which ways to send it are safer than text or email, what to cover first, and what to do after.
