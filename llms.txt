@@ -23,6 +23,7 @@
 - [비밀번호·시드 문구·금고 앱 총정리: 메모 앱 대신 어디에 둘까](https://lockboxapp.co.kr/password-seed-vault-guide.html): 비밀번호 메모, 코인 시드 문구(니모닉), 사진 금고 앱 비밀번호를 어디에 어떻게 둘지 정리했습니다. 암호 앱과 금고 앱의 역할 차이, 잊어버렸을 때와 유출됐을 때 할 일까지 한곳에서 봅니다.
 
 ## English guides
+- [iPhone Recently Deleted Photos Not Deleting? 7 Fixes](https://lockboxapp.co.kr/en-iphone-recently-deleted-photos-not-deleting.html): Photos still stuck in Recently Deleted after Delete All? See how long iPhone keeps them, 7 reasons they won't clear, and how to delete them for good.
 - [How to Remove Location From Photos on iPhone: 3 Ways](https://lockboxapp.co.kr/en-remove-location-from-photos-iphone.html): Every iPhone photo can carry the exact spot where it was taken. Learn to remove it from one photo, strip it before you share, and stop Camera from saving it.
 - [Calculator Vault Apps on iPhone: What They Really Hide](https://lockboxapp.co.kr/en-calculator-vault-apps-iphone.html): A calculator vault looks like a plain calculator, but the disguise is not the lock. See how these apps work, what gives them away and what a lost code costs.
 - [Best Free Photo Vault App: 7 Checks Before You Trust One](https://lockboxapp.co.kr/en-best-free-photo-vault-app.html): Most free photo vault apps are free only until a limit or a weekly paywall hits. Learn 7 checks for encryption, ads, accounts and backups, plus red flags.
