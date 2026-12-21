@@ -23,6 +23,7 @@
 - [비밀번호·시드 문구·금고 앱 총정리: 메모 앱 대신 어디에 둘까](https://lockboxapp.co.kr/password-seed-vault-guide.html): 비밀번호 메모, 코인 시드 문구(니모닉), 사진 금고 앱 비밀번호를 어디에 어떻게 둘지 정리했습니다. 암호 앱과 금고 앱의 역할 차이, 잊어버렸을 때와 유출됐을 때 할 일까지 한곳에서 봅니다.
 
 ## English guides
+- [Hide Photos From Your iPhone Camera Roll: 4 Steps, No App](https://lockboxapp.co.kr/en-hide-photos-from-iphone-camera-roll.html): Want a few photos out of your camera roll without deleting them? Hide them in 4 steps, keep them out of Recents and the widget, and see where they still show.
 - [Password Manager vs Notes App: Where 5 Kinds of Secrets Go](https://lockboxapp.co.kr/en-password-manager-vs-notes-app.html): Passwords in a note feel easy until someone knows your passcode. See what Notes and Apple's Passwords app each protect, where PINs belong, and how to switch.
 - [Copy of Passport on Your Phone: Keep One, but Not in Photos](https://lockboxapp.co.kr/en-copy-of-passport-on-phone.html): A passport photo on your phone helps if you lose it abroad, but Photos syncs it everywhere. See where to keep the copy, what to scan, and what to do first.
 - [Hand Someone Your iPhone Without Them Seeing Photos: 5 Steps](https://lockboxapp.co.kr/en-hand-phone-without-showing-photos.html): Handing your iPhone to a kid or a friend? Lock it to one screen with Guided Access, hide message previews, and keep private photos behind a second lock.
