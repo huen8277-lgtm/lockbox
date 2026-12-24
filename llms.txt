@@ -23,6 +23,7 @@
 - [비밀번호·시드 문구·금고 앱 총정리: 메모 앱 대신 어디에 둘까](https://lockboxapp.co.kr/password-seed-vault-guide.html): 비밀번호 메모, 코인 시드 문구(니모닉), 사진 금고 앱 비밀번호를 어디에 어떻게 둘지 정리했습니다. 암호 앱과 금고 앱의 역할 차이, 잊어버렸을 때와 유출됐을 때 할 일까지 한곳에서 봅니다.
 
 ## English guides
+- [Should I Keep a Picture of My Driver's License? 5 Rules](https://lockboxapp.co.kr/en-picture-of-drivers-license.html): A photo of your driver's license won't help at traffic stops or TSA but can help an identity thief. See when a copy helps, where to keep it, and how to send it.
 - [Should I Keep a Picture of My Birth Certificate? 4 Rules](https://lockboxapp.co.kr/en-picture-of-birth-certificate.html): A photo of your birth certificate won't get you a passport but can help an identity thief. See when a copy helps, where to keep it, and what to do if it leaks.
 - [Should I Keep a Picture of My Social Security Card? 5 Rules](https://lockboxapp.co.kr/en-picture-of-social-security-card.html): A photo of your Social Security card in your camera roll can sync to every device. See when a copy helps, how to mask and store one, and what to do if it leaks.
 - [Hide Photos From Your iPhone Camera Roll: 4 Steps, No App](https://lockboxapp.co.kr/en-hide-photos-from-iphone-camera-roll.html): Want a few photos out of your camera roll without deleting them? Hide them in 4 steps, keep them out of Recents and the widget, and see where they still show.
