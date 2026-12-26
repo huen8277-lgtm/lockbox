@@ -17,11 +17,11 @@
 function toggleTheme(){var d=document.documentElement,c=d.getAttribute('data-theme');var dark=c?c==='dark':matchMedia('(prefers-color-scheme: dark)').matches;var n=dark?'light':'dark';d.setAttribute('data-theme',n);try{localStorage.setItem('theme',n);}catch(e){}}</script><header class="top"><div class="wrap">
 <a class="logo" href="index.html"><i></i>Lockbox</a>
 <nav class="menu"><a href="index.html#features">기능</a><a href="index.html#how">작동 방식</a><a href="index.html#security">보안</a><a href="index.html#compare">비교</a><a href="guides.html">안내 글</a></nav>
-<div class="right"><button class="theme" onclick="toggleTheme()" aria-label="테마 전환">테마</button><a class="btn sm" href="index.html#download">앱 받기</a></div>
+<div class="right"><button class="theme" onclick="toggleTheme()" aria-label="테마 전환">테마</button><a class="btn sm" href="https://apps.apple.com/kr/app/id6833111384">앱 받기</a></div>
 </div></header>
 <main class="wrap narrow"><article>
 <h1>락박스 소개: 서버 없는 아이폰 사진 금고를 만드는 이유</h1><p class="meta"><time datetime="2026-12-02">2026-12-02</time> 작성 · 락박스</p>
-<p class="answer"><strong>한 줄 소개:</strong> 락박스(Lockbox)는 사진·동영상·신분증·카드·비밀번호를 아이폰 안에서만 AES-256-GCM으로 암호화해 보관하는 사진 금고 앱입니다. 회사 서버와 회원가입이 없어서 락박스를 만든 저희도, 애플도 금고 안을 볼 수 없습니다. 지금은 App Store 출시를 준비하고 있습니다.</p>
+<p class="answer"><strong>한 줄 소개:</strong> 락박스(Lockbox)는 사진·동영상·신분증·카드·비밀번호를 아이폰 안에서만 AES-256-GCM으로 암호화해 보관하는 사진 금고 앱입니다. 회사 서버와 회원가입이 없어서 락박스를 만든 저희도, 애플도 금고 안을 볼 수 없습니다. 지금 <a href="https://apps.apple.com/kr/app/id6833111384">App Store</a>에서 무료로 받을 수 있습니다.</p>
 <h2>왜 서버를 두지 않았나</h2>
 <p>대부분의 금고 앱은 사진을 회사 서버에 올립니다. 그러면 회사가 해킹되거나 내부 사람이 마음먹었을 때 사진이 열릴 수 있습니다. 락박스는 처음부터 서버를 만들지 않았습니다. 지켜 줄 서버가 없으니 털릴 서버도 없습니다. 이메일도 전화번호도 묻지 않습니다.</p>
 <h2>어떻게 잠그나: 기술 사양</h2>
